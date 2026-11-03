@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@500;700&display=swap');
+
+.order-form-bg {
+  background: #f5f3f0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.order-form-container {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px rgba(36,40,64,0.09);
+  padding: 52px 56px 44px 56px;
+  max-width: 780px;
+  width: 100%;
+  position: relative;
+  font-family: 'Montserrat', Arial, sans-serif;
+  margin: 44px auto;
+}
+
+.order-form-close {
+  position: absolute;
+  top: 30px;
+  right: 38px;
+  background: none;
+  border: none;
+  font-size: 2.1rem;
+  color: #b94747;
+  cursor: pointer;
+  font-weight: 700;
+  transition: color 0.18s;
+  z-index: 2;
+}
+
+.order-form-close:hover {
+  color: #232b36;
+}
+
+.order-form-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.order-form-header h2 {
+  font-family: 'Playfair Display', serif;
+  color: #b94747;
+  font-size: 2.2rem;
+  margin-bottom: 3px;
+  font-weight: 500;
+  letter-spacing: 1.2px;
+}
+
+.order-form-subtitle {
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #232b36;
+  font-size: 1.11rem;
+  font-weight: 500;
+  letter-spacing: 0.7px;
+  margin-bottom: 2px;
+}
+
+.order-form {
+  width: 100%;
+}
+
+.order-form-row {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.order-form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+}
+
+.order-form-group.full {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.order-form-group label {
+  font-size: 1.07rem;
+  color: #232b36;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.order-form-group input,
+.order-form-group select,
+.order-form-group textarea {
+  font-size: 1.07rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  padding: 13px 16px;
+  border: 1.5px solid #e4e3e0;
+  border-radius: 7px;
+  background: #f8f7f4;
+  color: #232323;
+  outline: none;
+  margin-bottom: 0;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+  font-weight: 500;
+}
+
+.order-form-group input:focus,
+.order-form-group select:focus,
+.order-form-group textarea:focus {
+  border-color: #b94747;
+  box-shadow: 0 0 0 2px rgba(185,71,71, 0.09);
+}
+
+.order-form-group input::placeholder,
+.order-form-group textarea::placeholder {
+  color: #bdbcb7;
+  font-weight: 400;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.order-form-group.select-country {
+  position: relative;
+}
+.order-form-group.select-country select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23232b36' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+}
+
+/* Payment Details Section */
+.payment-details-section {
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.payment-details-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #232b36;
+  margin-bottom: 16px;
+  letter-spacing: 0.5px;
+}
+
+.payment-details-card {
+  background: #f8f7f4;
+  border: 1.5px solid #e4e3e0;
+  border-radius: 12px;
+  padding: 24px 28px;
+}
+
+.payment-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.payment-row:last-child {
+  margin-bottom: 0;
+}
+
+.payment-label {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.payment-value {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1rem;
+  color: #232b36;
+  font-weight: 600;
+  text-align: right;
+}
+
+.payment-divider {
+  height: 1px;
+  background: #e4e3e0;
+  margin: 16px 0;
+}
+
+.payment-row.total .payment-label,
+.payment-row.total .payment-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #b94747;
+}
+
+.payment-row.method {
+  background: #fff;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+
+.payment-row.method .payment-label {
+  color: #232b36;
+  font-weight: 600;
+}
+
+.payment-row.method .payment-value {
+  color: #b94747;
+  font-weight: 700;
+}
+
+.order-form-submit {
+  width: 100%;
+  background: #b94747;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 14px 0;
+  font-size: 1.11rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 2px 8px rgba(185,71,71,0.08);
+  transition: background 0.18s, box-shadow 0.18s;
+}
+
+.order-form-submit:hover {
+  background: #a22f2f;
+  box-shadow: 0 4px 18px rgba(185,71,71,0.14);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .order-form-container {
+    padding: 24px 8px 20px 8px;
+    max-width: 98vw;
+    margin: 18px auto;
+  }
+  .order-form-row {
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .order-form-group {
+    min-width: 100px;
+  }
+  .order-form-close {
+    top: 14px;
+    right: 16px;
+    font-size: 1.7rem;
+  }
+  .order-form-header h2 {
+    font-size: 1.4rem;
+  }
+  
+  .payment-details-card {
+    padding: 20px;
+  }
+  
+  .payment-label,
+  .payment-value {
+    font-size: 0.95rem;
+  }
+  
+  .payment-row.total .payment-label,
+  .payment-row.total .payment-value {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,450 @@
+/* Action Buttons */
+.btn-edit-status,
+.btn-approve,
+.btn-revert {
+  border: none;
+  padding: 8px 18px;
+  font-size: 0.9rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.18s;
+  border-radius: 6px;
+  text-transform: capitalize;
+  letter-spacing: 0.3px;
+  min-width: 110px;
+}
+
+.btn-approve {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1.5px solid #bbf7d0;
+}
+
+.btn-approve:hover {
+  background: #dcfce7;
+  color: #15803d;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(22, 163, 74, 0.15);
+}
+
+.btn-revert {
+  background: #fff5f5;
+  color: #b94747;
+  border: 1.5px solid #fecaca;
+}
+
+.btn-revert:hover {
+  background: #fee2e2;
+  color: #991b1b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(185, 71, 71, 0.15);
+}
+
+.btn-approve svg,
+.btn-revert svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.action-buttons-edit {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-cancel-edit {
+  border: none;
+  background: none;
+  padding: 6px 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.18s;
+  color: #e74c3c;
+  border-radius: 4px;
+  font-size: 1.1rem;
+}
+
+.btn-cancel-edit:hover {
+  color: #c0392b;
+  background: rgba(231, 76, 60, 0.08);
+  transform: scale(1.1);
+}
+
+.btn-cancel-edit svg {
+  width: 16px;
+  height: 16px;
+}@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@500;700&display=swap');
+
+.order-management {
+  width: 100%;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* Header */
+.order-management-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #232b36;
+  margin: 0 0 28px 0;
+  letter-spacing: 0.3px;
+}
+
+/* Controls */
+.order-controls {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 24px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.search-wrapper {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 1rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px 12px 45px;
+  border: 1.5px solid #e4e3e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #232323;
+  background: #f8f7f4;
+  transition: border-color 0.18s, box-shadow 0.18s;
+  box-sizing: border-box;
+}
+
+.search-input:focus {
+  border-color: #b94747;
+  box-shadow: 0 0 0 3px rgba(185, 71, 71, 0.1);
+  outline: none;
+  background: #fff;
+}
+
+.search-input::placeholder {
+  color: #d4d1ca;
+}
+
+.sort-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sort-wrapper label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #232b36;
+  white-space: nowrap;
+}
+
+.sort-select {
+  padding: 10px 36px 10px 16px;
+  border: 1.5px solid #e4e3e0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #232323;
+  background: #f8f7f4;
+  cursor: pointer;
+  transition: border-color 0.18s, box-shadow 0.18s;
+  min-width: 140px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+}
+
+.sort-select:hover {
+  border-color: #b94747;
+}
+
+.sort-select:focus {
+  border-color: #b94747;
+  box-shadow: 0 0 0 3px rgba(185, 71, 71, 0.1);
+  outline: none;
+  background: #fff;
+}
+
+/* Stats */
+.order-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.stat-item {
+  background: #ededed;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #b94747;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #232b36;
+  text-align: center;
+}
+
+/* Table */
+.order-table-wrapper {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.order-table thead {
+  background: #ededed;
+}
+
+.order-table th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #232b36;
+  letter-spacing: 0.3px;
+  border-bottom: 2px solid #e4e3e0;
+}
+
+.order-table tbody tr {
+  border-bottom: 1px solid #f3f3f3;
+  transition: background 0.15s;
+}
+
+.order-table tbody tr:hover {
+  background: #fafafa;
+}
+
+.order-table td {
+  padding: 16px 20px;
+  font-size: 0.95rem;
+  color: #232323;
+  vertical-align: middle;
+}
+
+.order-id {
+  font-weight: 600;
+  color: #b94747;
+  font-family: 'Courier New', monospace;
+}
+
+.customer-name {
+  font-weight: 600;
+  color: #232b36;
+}
+
+.package-name {
+  color: #666;
+}
+
+.order-date {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Status Badge */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  border: none;
+  min-width: 110px;
+}
+
+.status-request {
+  background: #fff5f5;
+  color: #b94747;
+  border: 1.5px solid #fecaca;
+}
+
+.status-approved {
+  background: #f0fdf4;
+  color: #16a34a;
+  border: 1.5px solid #bbf7d0;
+}
+
+/* Status Edit */
+.status-edit {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-select {
+  padding: 8px 32px 8px 12px;
+  border: 1.5px solid #e4e3e0;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #232323;
+  background: #f8f7f4;
+  cursor: pointer;
+  font-weight: 600;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23333' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  min-width: 130px;
+  transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.status-select:hover {
+  border-color: #b94747;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #b94747;
+  box-shadow: 0 0 0 3px rgba(185, 71, 71, 0.1);
+  background: #fff;
+}
+
+/* Action Buttons */
+.btn-edit-status {
+  background: none;
+  color: #4a90e2;
+  border: none;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.18s, transform 0.18s;
+}
+
+.btn-edit-status:hover {
+  color: #357abd;
+  transform: scale(1.15);
+}
+
+.action-buttons-edit {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-cancel-edit {
+  border: none;
+  background: none;
+  padding: 0;
+  width: 20px;
+  height: 20px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.18s, transform 0.18s;
+  color: #e74c3c;
+}
+
+.btn-cancel-edit:hover {
+  color: #c0392b;
+  transform: scale(1.15);
+}
+
+/* No Data */
+.no-data {
+  text-align: center;
+  padding: 40px 20px !important;
+  color: #999;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .order-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-wrapper {
+    min-width: 100%;
+  }
+
+  .sort-wrapper {
+    justify-content: space-between;
+  }
+
+  .order-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .order-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .order-table {
+    min-width: 800px;
+  }
+}
+
+@media (max-width: 600px) {
+  .order-management-title {
+    font-size: 1.3rem;
+  }
+
+  .order-table th,
+  .order-table td {
+    padding: 12px 10px;
+    font-size: 0.85rem;
+  }
+
+  .stat-number {
+    font-size: 1.5rem;
+  }
+
+  .stat-label {
+    font-size: 0.85rem;
+  }
+}
